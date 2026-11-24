@@ -3,17 +3,10 @@ using UnityEngine;
 
 public class Game_Manager : MonoBehaviour
 {
-    public int coins = 0;
+    public int coinsCollected;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+public void CollectecCoint()
     {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+        coinsCollected++;
     }
 }

@@ -47,14 +47,15 @@ public class Player_Controller : MonoBehaviour
 
     public void OnControllerColliderHit(ControllerColliderHit hit)
     {
-        Debug.Log("Collided with: " + hit.gameObject.name);
-        Collectable_Controller collectable = hit.gameObject.GetComponent<Collectable_Controller>();
-        if (collectable.isCollected == false) 
+        if (hit.gameObject.CompareTag("coin"))
         {
-            collectable.isCollected = true;
-            manager.coins++;
-            Debug.Log("Coins:" + manager.coins);
-            Destroy(hit.gameObject);
+            Collectable_Controller collectable = hit.gameObject.GetComponent<Collectable_Controller>();
+            if (collectable.isCollected == false) 
+            {
+                collectable.isCollected = true;
+                manager.coinsCollected++;
+                Destroy(hit.gameObject);
+            }
         }
     }
 }
