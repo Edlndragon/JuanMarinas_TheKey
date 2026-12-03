@@ -53,7 +53,7 @@ public class Player_Controller : MonoBehaviour
             if (collectable.isCollected == false) 
             {
                 collectable.isCollected = true;
-                manager.coinsCollected++;
+                manager.CollectecCoint();
                 Destroy(hit.gameObject);
             }
         }

@@ -752,7 +752,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ee494c298909c044b90f10548fce3b9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  coins: 0
+  coinsCollected: 0
+  coinsCounter: {fileID: 643191426}
 --- !u!4 &350285056
 Transform:
   m_ObjectHideFlags: 0
